@@ -1,5 +1,5 @@
 /* Trazalia - service worker: solo la app, nunca Supabase */
-var CACHE = 'trazalia-v1.1.0';
+var CACHE = 'trazalia-v1.1.1';
 var SHELL = ['./', './index.html', './manifest.webmanifest',
   './icons/apple-touch-icon.png', './icons/icon-192.png',
   './icons/icon-512.png', './icons/icon-maskable-512.png'];
